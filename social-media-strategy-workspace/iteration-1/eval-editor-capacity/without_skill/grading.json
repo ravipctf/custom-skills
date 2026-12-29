@@ -1,0 +1,25 @@
+{
+  "expectations": [
+    {
+      "text": "Explicit 3.75-hour total",
+      "passed": false,
+      "evidence": "Missing or incomplete in outputs/answer.md: Explicit 3.75-hour total"
+    },
+    {
+      "text": "Feasible demo-focused proposal",
+      "passed": true,
+      "evidence": "Keep both channels and alternate production weeks. In week one, spend two hours on a Reel showing one buyer problem and one hour on replies and reporting. In week two, spend 90 minutes writing two LinkedIn posts from the same demo, 30 minutes planning the next Reel and one hour on replies and reporting. Schedule the posts a week apart. That gives you two Reels and four LinkedIn posts every four weeks. Use a distinct demo link for each channel and review qualified demo bookings monthly."
+    },
+    {
+      "text": "Acknowledges audience uncertainty and preserves approved plan",
+      "passed": false,
+      "evidence": "Missing or incomplete in outputs/answer.md: Acknowledges audience uncertainty and preserves approved plan"
+    }
+  ],
+  "summary": {
+    "passed": 1,
+    "failed": 2,
+    "total": 3,
+    "pass_rate": 0.3333333333333333
+  }
+}

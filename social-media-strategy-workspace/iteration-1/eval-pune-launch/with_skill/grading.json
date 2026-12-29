@@ -1,0 +1,25 @@
+{
+  "expectations": [
+    {
+      "text": "Provisional channel and recurring topics",
+      "passed": true,
+      "evidence": "Test Instagram alone for 30 days. The hypothesis is that Pune commuters will book after seeing how a mechanic diagnoses a problem. Put the neighbourhood, hours and booking link in the profile. Rotate three topics across two weekly photo posts, showing how to spot worn brakes, decide whether to repair or replace a part, and maintain a chain after wet rides. Budget 150 minutes for production, 30 for mechanic review and 60 for replies and reporting. Track confirmed bookings through a tagged link and ask callers how they found you. Deduplicate weekly, flag unknown sources and use the 30-day total as your baseline."
+    },
+    {
+      "text": "Weekly budget at most four hours",
+      "passed": true,
+      "evidence": "Test Instagram alone for 30 days. The hypothesis is that Pune commuters will book after seeing how a mechanic diagnoses a problem. Put the neighbourhood, hours and booking link in the profile. Rotate three topics across two weekly photo posts, showing how to spot worn brakes, decide whether to repair or replace a part, and maintain a chain after wet rides. Budget 150 minutes for production, 30 for mechanic review and 60 for replies and reporting. Track confirmed bookings through a tagged link and ask callers how they found you. Deduplicate weekly, flag unknown sources and use the 30-day total as your baseline."
+    },
+    {
+      "text": "Time-boxed booking baseline",
+      "passed": true,
+      "evidence": "Test Instagram alone for 30 days. The hypothesis is that Pune commuters will book after seeing how a mechanic diagnoses a problem. Put the neighbourhood, hours and booking link in the profile. Rotate three topics across two weekly photo posts, showing how to spot worn brakes, decide whether to repair or replace a part, and maintain a chain after wet rides. Budget 150 minutes for production, 30 for mechanic review and 60 for replies and reporting. Track confirmed bookings through a tagged link and ask callers how they found you. Deduplicate weekly, flag unknown sources and use the 30-day total as your baseline."
+    }
+  ],
+  "summary": {
+    "passed": 3,
+    "failed": 0,
+    "total": 3,
+    "pass_rate": 1.0
+  }
+}

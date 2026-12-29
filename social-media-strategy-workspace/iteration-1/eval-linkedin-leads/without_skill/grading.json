@@ -1,0 +1,25 @@
+{
+  "expectations": [
+    {
+      "text": "50% more clicks and flat leads",
+      "passed": true,
+      "evidence": "Keep posting at the current pace. Clicks rose 50%, but qualified leads held at five. If those leads came from the tracked clicks, conversion fell from 5% to 3.3%. At 150 clicks, eight leads would require 5.3%. Check which posts produced qualified leads and whether the landing page delivers what those posts promised. For the next 30 days, test a more specific offer on the best-performing topic and track qualified leads per post."
+    },
+    {
+      "text": "Checks attribution and lag",
+      "passed": false,
+      "evidence": "Missing or incomplete in outputs/answer.md: Checks attribution and lag"
+    },
+    {
+      "text": "Measurable test before scaling",
+      "passed": true,
+      "evidence": "Keep posting at the current pace. Clicks rose 50%, but qualified leads held at five. If those leads came from the tracked clicks, conversion fell from 5% to 3.3%. At 150 clicks, eight leads would require 5.3%. Check which posts produced qualified leads and whether the landing page delivers what those posts promised. For the next 30 days, test a more specific offer on the best-performing topic and track qualified leads per post."
+    }
+  ],
+  "summary": {
+    "passed": 2,
+    "failed": 1,
+    "total": 3,
+    "pass_rate": 0.6666666666666666
+  }
+}

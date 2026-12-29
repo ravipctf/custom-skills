@@ -1,0 +1,17 @@
+{
+  "skill_name": "social-media-strategy",
+  "with_skill": {
+    "mean": 1.0,
+    "stddev": 0.0,
+    "passed": 9,
+    "total": 9
+  },
+  "without_skill": {
+    "mean": 0.5555555555555556,
+    "stddev": 0.15713484026367722,
+    "passed": 5,
+    "total": 9
+  },
+  "delta": 0.4444444444444444,
+  "limitations": "One batch per condition. Baseline used condensed prompts, skill used original prompts. Manual exploratory grading. Standard deviation across cases."
+}

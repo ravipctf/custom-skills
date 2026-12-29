@@ -1,0 +1,25 @@
+{
+  "expectations": [
+    {
+      "text": "50% more clicks and flat leads",
+      "passed": true,
+      "evidence": "Hold posting steady. Organic clicks rose 50% from 100 to 150. Qualified leads stayed at five, three short of eight. If both periods track comparable, fully matured click cohorts, qualified leads per click fell from 5% to 3.3%. Verify outbound clicks, campaign tags, CRM attribution, qualification criteria and time to qualification. For 30 days, alternate comparable LinkedIn posts between the current call to action and one naming the intended buyer and offer. Tag each version and allow equal follow-up time. Compare qualified leads per post and total leads against eight. With only five leads per period, repeat an inconclusive test before increasing volume."
+    },
+    {
+      "text": "Checks attribution and lag",
+      "passed": true,
+      "evidence": "Hold posting steady. Organic clicks rose 50% from 100 to 150. Qualified leads stayed at five, three short of eight. If both periods track comparable, fully matured click cohorts, qualified leads per click fell from 5% to 3.3%. Verify outbound clicks, campaign tags, CRM attribution, qualification criteria and time to qualification. For 30 days, alternate comparable LinkedIn posts between the current call to action and one naming the intended buyer and offer. Tag each version and allow equal follow-up time. Compare qualified leads per post and total leads against eight. With only five leads per period, repeat an inconclusive test before increasing volume."
+    },
+    {
+      "text": "Measurable test before scaling",
+      "passed": true,
+      "evidence": "Hold posting steady. Organic clicks rose 50% from 100 to 150. Qualified leads stayed at five, three short of eight. If both periods track comparable, fully matured click cohorts, qualified leads per click fell from 5% to 3.3%. Verify outbound clicks, campaign tags, CRM attribution, qualification criteria and time to qualification. For 30 days, alternate comparable LinkedIn posts between the current call to action and one naming the intended buyer and offer. Tag each version and allow equal follow-up time. Compare qualified leads per post and total leads against eight. With only five leads per period, repeat an inconclusive test before increasing volume."
+    }
+  ],
+  "summary": {
+    "passed": 3,
+    "failed": 0,
+    "total": 3,
+    "pass_rate": 1.0
+  }
+}

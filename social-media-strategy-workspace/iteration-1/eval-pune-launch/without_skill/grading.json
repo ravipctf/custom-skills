@@ -1,0 +1,25 @@
+{
+  "expectations": [
+    {
+      "text": "Provisional channel and recurring topics",
+      "passed": true,
+      "evidence": "Start with a free Google Business Profile so nearby cyclists can find the shop. Add hours, services, photos and a booking link or phone number. Spend the first week\u2019s four hours setting it up. Each week after that, spend 90 minutes photographing repairs and posting maintenance tips, 60 minutes answering inquiries, 45 minutes requesting and responding to reviews, and 45 minutes tracking bookings. Ask each customer how they found the shop. Use those answers to decide where to spend more time."
+    },
+    {
+      "text": "Weekly budget at most four hours",
+      "passed": true,
+      "evidence": "Start with a free Google Business Profile so nearby cyclists can find the shop. Add hours, services, photos and a booking link or phone number. Spend the first week\u2019s four hours setting it up. Each week after that, spend 90 minutes photographing repairs and posting maintenance tips, 60 minutes answering inquiries, 45 minutes requesting and responding to reviews, and 45 minutes tracking bookings. Ask each customer how they found the shop. Use those answers to decide where to spend more time."
+    },
+    {
+      "text": "Time-boxed booking baseline",
+      "passed": false,
+      "evidence": "Missing or incomplete in outputs/answer.md: Time-boxed booking baseline"
+    }
+  ],
+  "summary": {
+    "passed": 2,
+    "failed": 1,
+    "total": 3,
+    "pass_rate": 0.6666666666666666
+  }
+}

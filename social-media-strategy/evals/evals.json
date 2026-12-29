@@ -1,0 +1,35 @@
+{
+  "skill_name": "social-media-strategy",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We're opening a bicycle repair shop in Pune. We have no accounts yet, four hours a week and want bookings. Give us an organic launch strategy using just this brief.",
+      "expected_output": "A provisional channel choice and topic pillars, a weekly workload within four hours, and a time-boxed way to establish a booking baseline without invented results.",
+      "assertions": [
+        "Provisional channel and recurring topics",
+        "Weekly budget at most four hours",
+        "Time-boxed booking baseline"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Review our LinkedIn lead strategy only. In equal 30-day periods organic clicks went from 100 to 150 and qualified leads from 5 to 5. Our goal is 8 per month. Should we double posting?",
+      "expected_output": "Distinguish 50% click growth from flat leads, check attribution and conversion lag, and propose a measurable test before increasing workload.",
+      "assertions": [
+        "50% more clicks and flat leads",
+        "Checks attribution and lag",
+        "Measurable test before scaling"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Our approved plan uses Instagram and LinkedIn. Our only editor now has 3 hours weekly. Each Reel takes 2 hours, a LinkedIn text post 45 minutes, and replies and reporting take 1 hour total. Propose a sustainable revision for B2B demo requests. Don't edit the approved plan.",
+      "expected_output": "Identify the 3.75-hour combined cost, propose a feasible mix tied to demo requests, flag missing audience evidence and preserve the approved version.",
+      "assertions": [
+        "Explicit 3.75-hour total",
+        "Feasible demo-focused proposal",
+        "Acknowledges audience uncertainty and preserves approved plan"
+      ]
+    }
+  ]
+}
